@@ -1,0 +1,34 @@
+[
+    {
+        "descripcion": "Lapiz Negro AB",
+        "precio": 1.5
+    },
+    {
+        "descripcion": "Goma de borrar blanca tecnica",
+        "precio": 0.75
+    },
+    {
+        "descripcion": "Lapices de color x 12 unidades Faber Castel",
+        "precio": 5.0
+    },
+    {
+        "descripcion": "Regla 30cm Faber Castel",
+        "precio": 2.0
+    },
+    {
+        "descripcion": "Lapiz mecanico 2B BIC portaminas",
+        "precio": 1.5
+    },
+    {
+        "descripcion": "Block A4 x 500hojas Resma de papel",
+        "precio": 7.5
+    },
+    {
+        "descripcion": "Lapiz mecanico 3B BIC portaminas",
+        "precio": 2.0
+    },
+    {
+        "descripcion": "Goma de borrar blanca tecnica maped",
+        "precio": 1.0
+    }
+]
